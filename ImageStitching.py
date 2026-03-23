@@ -4,8 +4,8 @@ import random
 import HarrisCorner
 
 #import images
-image1 = cv2.imread('image1.jpg')
-image2 = cv2.imread('image2.jpg')
+image1 = cv2.imread('nachtwacht1.jpg')
+image2 = cv2.imread('nachtwacht2.jpg')
 
 image1_original = image1.copy()
 image2_original = image2.copy()
