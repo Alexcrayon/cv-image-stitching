@@ -26,7 +26,7 @@ pip install numpy opencv-python
 ## Usage
 
 ```bash
-python imageStitch.py
+python ImageStitching.py
 ```
 
 ### Controls
