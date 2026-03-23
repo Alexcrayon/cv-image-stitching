@@ -1,6 +1,8 @@
 # Image Stitching
 
 An image stitching pipeline built from scratch in Python using OpenCV and NumPy. The program detects features across two input images, computes correspondences, estimates a homography via RANSAC, and blends the results into a single stitched output.
+![Screenshot1](./Screenshot1.png)
+![Screenshot2](./Screenshot2.png)
 
 ## Features
 
@@ -10,6 +12,7 @@ An image stitching pipeline built from scratch in Python using OpenCV and NumPy.
 - Forward and backward image warping
 - Feathered blending for smooth transitions between stitched images
 - Interactive step-by-step visualization of each pipeline stage
+
 
 ## Prerequisites
 
@@ -25,8 +28,17 @@ pip install numpy opencv-python
 
 ## Usage
 
+Before running, open `ImageStitching.py` and set your input images on lines 6–7:
+
+```python
+image1 = cv2.imread('your_left_image.jpg')
+image2 = cv2.imread('your_right_image.jpg')
+```
+
+Then run:
+
 ```bash
-python ImageStitching.py
+python imageStitch.py
 ```
 
 ### Controls
