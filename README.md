@@ -1,8 +1,12 @@
 # Image Stitching
 
 An image stitching pipeline built from scratch in Python using OpenCV and NumPy. The program detects features across two input images, computes correspondences, estimates a homography via RANSAC, and blends the results into a single stitched output.
-![Screenshot1](./Screenshot1.png)
-![Screenshot2](./Screenshot2.png)
+
+
+| FeatureMatch | Stitching |
+|--------------|-----------|
+| ![](./Screenshot1.png) | ![](./Screenshot2.png) |
+
 
 ## Features
 
